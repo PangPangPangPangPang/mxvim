@@ -69,20 +69,20 @@ return {
         },
         menu = {
           border = "none",
-          winblend = 30,
+          winblend = mxvim.blend.cmp,
           draw = { treesitter = { "lsp" } },
         },
         documentation = {
           auto_show = true,
           window = {
-            winblend = 30,
+            winblend = mxvim.blend.cmp,
           },
         },
       },
       signature = {
         enabled = true,
         window = {
-          winblend = 30,
+          winblend = mxvim.blend.cmp,
         },
       },
       cmdline = {

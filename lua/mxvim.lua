@@ -8,6 +8,12 @@ mxvim.current_theme = "kanagawa"
 mxvim.background = "dark"
 -- simple / pure / normal
 mxvim.style = "simple"
+-- transparency, 0 (opaque) ~ 100 (fully transparent)
+mxvim.blend = {
+  float = 0, -- global 'winblend' for floating windows
+  pum = 0, -- 'pumblend' for the builtin popup menu
+  cmp = 0, -- blink.cmp menu / documentation / signature windows
+}
 mxvim.use_coc = false
 mxvim.use_cmp = true
 mxvim.use_notify = false

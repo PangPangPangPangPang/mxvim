@@ -8,7 +8,7 @@ local dmap = require("utils").dmap
 o.background = mxvim.background
 g.editorconfig = true
 
-o.winblend = fn.exists("g:neovide") == 1 and 30 or 10
+o.winblend = mxvim.blend.float
 
 -- disable netrw
 g.loaded_netrwPlugin = 1
@@ -69,7 +69,7 @@ o.pumheight = 20
 
 if fn.exists("&pumblend") then
   o.wildoptions = "pum"
-  o.pumblend = 10
+  o.pumblend = mxvim.blend.pum
 end
 
 o.wildignore = "*.o,*~,*.pyc"
