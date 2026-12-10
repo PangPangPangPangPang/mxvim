@@ -202,6 +202,7 @@ require("utils").hook_print()
 -- Source the switch.vim file
 cmd("source " .. vim.fn.stdpath("config") .. "/viml/switch.vim")
 
+opt.messagesopt = "hit-enter,history:500,progress:c,maxheight:50,timeout:5000"
 require("vim._core.ui2").enable({
   enable = true,
   msg = {
@@ -233,15 +234,11 @@ require("vim._core.ui2").enable({
       wmsg = "msg",
       typed_cmd = "cmd",
     },
-    cmd = {
-      height = 0.5,
-    },
     dialog = {
       height = 0.5,
     },
     msg = {
       height = 0.3,
-      timeout = 5000,
     },
     pager = {
       height = 0.5,
