@@ -2,8 +2,8 @@ _G.mxvim = {}
 
 -- nightfly github-theme miramare vscode nord onedarkpro rose-pine catppuccin
 -- gruvbox-material gruvbox kanagawa nightfox tundra oh-lucy oh-lucy-evening
--- melange monokai tokyonight oxocarbon bamboo modus citruszest newpaper flexoki techbase cendre suannhai
-mxvim.current_theme = "kanagawa"
+-- melange monokai tokyonight oxocarbon bamboo modus citruszest newpaper flexoki techbase cendre suannhai blade-runner
+mxvim.current_theme = "blade-runner"
 -- light / dark
 mxvim.background = "dark"
 -- simple / pure / normal
